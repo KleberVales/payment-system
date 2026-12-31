@@ -237,3 +237,8 @@ The project can be extended to explore additional backend and software-design co
 🎓 **Bachelor's Degree in Computer Science**  
 🎓 **MBA in Web Software Development**
 
+**CERTIFICATIONS**
+
+🏆 **OCI 2025 – DevOps Professional | Generative AI Professional**  
+
+
