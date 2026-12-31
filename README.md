@@ -243,6 +243,9 @@ The project can be extended to explore additional backend and software-design co
 🏆 **OCI Architect Associate**  
 🏆 **OCA – Java SE 7 Programmer | MTA – Software Development Fundamentals**  
 🏆 **OCI AI Foundations Associate | Agentic AI Certified Fundations Associate**  
+🏆 **Scrum Fundamentals Certified (SFC™)**
+
+© 2023 <a href="https://github.com/KleberVales">Kleber Vales</a> 
 
 
 
