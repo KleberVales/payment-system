@@ -240,5 +240,7 @@ The project can be extended to explore additional backend and software-design co
 **CERTIFICATIONS**
 
 🏆 **OCI 2025 – DevOps Professional | Generative AI Professional**  
+🏆 **OCI Architect Associate**  
+
 
 
