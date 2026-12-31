@@ -235,5 +235,5 @@ The project can be extended to explore additional backend and software-design co
 `DevOps` | `Cloud` | `Generative AI` | `Software Architecture` | `Agile Methodologies`
 
 🎓 **Bachelor's Degree in Computer Science**  
-
+🎓 **MBA in Web Software Development**
 
