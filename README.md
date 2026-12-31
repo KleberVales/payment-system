@@ -230,5 +230,7 @@ The project can be extended to explore additional backend and software-design co
 📧 Email: klebervales.dev@gmail.com  
 🔗 LinkedIn: [linkedin.com/in/kleber-vales](https://www.linkedin.com/in/kleber-vales)
 
+**Java & Spring Software Engineer**
 
+`DevOps` | `Cloud` | `Generative AI` | `Software Architecture` | `Agile Methodologies`
 
